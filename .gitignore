@@ -1,0 +1,9 @@
+*.pdf
+*.zip
+pdfs/
+IAI/
+cached_papers/
+messages.json
+node_modules/
+.env
+__pycache__/
